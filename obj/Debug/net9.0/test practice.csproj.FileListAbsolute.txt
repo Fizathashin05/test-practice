@@ -1,0 +1,14 @@
+D:\test practice\bin\Debug\net9.0\test practice.exe
+D:\test practice\bin\Debug\net9.0\test practice.deps.json
+D:\test practice\bin\Debug\net9.0\test practice.runtimeconfig.json
+D:\test practice\bin\Debug\net9.0\test practice.dll
+D:\test practice\bin\Debug\net9.0\test practice.pdb
+D:\test practice\obj\Debug\net9.0\test practice.GeneratedMSBuildEditorConfig.editorconfig
+D:\test practice\obj\Debug\net9.0\test practice.AssemblyInfoInputs.cache
+D:\test practice\obj\Debug\net9.0\test practice.AssemblyInfo.cs
+D:\test practice\obj\Debug\net9.0\test practice.csproj.CoreCompileInputs.cache
+D:\test practice\obj\Debug\net9.0\test practice.dll
+D:\test practice\obj\Debug\net9.0\refint\test practice.dll
+D:\test practice\obj\Debug\net9.0\test practice.pdb
+D:\test practice\obj\Debug\net9.0\test practice.genruntimeconfig.cache
+D:\test practice\obj\Debug\net9.0\ref\test practice.dll
